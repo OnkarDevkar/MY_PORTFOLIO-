@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Onkar Devkar logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7a1a"/>
+      <stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <g fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="20.5" cy="32" r="10"/>
+    <path d="M38 20H41.5A12 12 0 0 1 41.5 44H38Z"/>
+  </g>
+</svg>

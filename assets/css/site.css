@@ -61,7 +61,7 @@ main, .footer { position: relative; z-index: 1; }
 }
 .nav-hide { transform: translateY(-130%); }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 700; }
-.brand-mark { width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; background: var(--grad); color: #fff; box-shadow: 0 6px 16px rgba(255, 122, 26, .4); transition: transform .5s var(--ease); }
+.brand-mark { width: 32px; height: 32px; border-radius: 10px; display: block; box-shadow: 0 6px 16px rgba(255, 122, 26, .4); transition: transform .5s var(--ease); }
 .brand:hover .brand-mark { transform: rotate(-12deg) scale(1.08); }
 .nav-links { display: flex; gap: 4px; margin-inline: auto; }
 .nav-links a { position: relative; display: block; padding: 8px 14px; font-size: 14px; font-weight: 500; color: var(--muted); border-radius: 999px; transition: color .25s, background .25s; }
