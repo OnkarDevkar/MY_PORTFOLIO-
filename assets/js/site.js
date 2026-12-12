@@ -172,14 +172,34 @@
   lb.addEventListener("click", function (e) { if (e.target !== lbImg) closeLb(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !lb.hidden) closeLb(); });
 
-  /* ---- contact form (Formspree) ---- */
+  /* ---- contact form ----
+     Sends through EmailJS (branded HTML email, see assets/email-template.html) once the three
+     values below are filled in. Until then it falls back to Formspree so the form never breaks. */
+  var EMAILJS = { serviceId: "", templateId: "", publicKey: "" };
+
   var form = $("#contactForm"), status = $("#formStatus");
+  function viaEmailJS(data) {
+    return fetch("https://api.emailjs.com/api/v1.0/email/send", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        service_id: EMAILJS.serviceId, template_id: EMAILJS.templateId, user_id: EMAILJS.publicKey,
+        template_params: { name: data.name, email: data.email, subject: data.subject, message: data.message, time: new Date().toLocaleString() }
+      })
+    });
+  }
+  function viaFormspree() {
+    return fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
+  }
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }
+    if (form.elements._gotcha.value) return; // spam trap filled in: silently drop
+    var data = { name: form.elements.name.value, email: form.elements.email.value, subject: form.elements.subject.value, message: form.elements.message.value };
+    form.elements._subject.value = "[Portfolio] " + data.subject + " — from " + data.name;
+    var useEmailJS = EMAILJS.serviceId && EMAILJS.templateId && EMAILJS.publicKey;
     var btn = $("button[type=submit]", form);
     btn.disabled = true; status.className = "form-status"; status.textContent = "Sending…";
-    fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+    (useEmailJS ? viaEmailJS(data) : viaFormspree())
       .then(function (r) {
         if (!r.ok) throw new Error();
         status.className = "form-status ok"; status.textContent = "Thank you! Your message has been sent."; form.reset();

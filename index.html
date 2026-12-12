@@ -407,6 +407,8 @@
             </div>
             <label class="field"><input type="text" name="subject" placeholder=" " required><span>Subject</span></label>
             <label class="field"><textarea name="message" rows="5" placeholder=" " required></textarea><span>Message</span></label>
+            <input type="hidden" name="_subject" value="New message from your portfolio">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
             <button type="submit" class="btn btn-primary">Send message <i class="bi bi-send"></i></button>
             <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
           </form>

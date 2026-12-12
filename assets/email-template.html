@@ -1,0 +1,61 @@
+<!--
+  EmailJS template for the portfolio contact form.
+  In EmailJS: Email Templates -> Create New Template -> "Code editor" -> paste this whole file.
+  Template settings:
+    Subject:   [Portfolio] {{subject}} - from {{name}}
+    To email:  onkardevkar4@gmail.com
+    Reply To:  {{email}}
+    From name: Portfolio Contact Form
+  Variables used: {{name}}, {{email}}, {{subject}}, {{message}}, {{time}}
+  The logo is loaded from the public GitHub raw URL below (PNG, because email clients block SVG).
+-->
+<!DOCTYPE html>
+<html lang="en">
+<body style="margin:0;padding:0;background:#f3f4f9;font-family:Arial,Helvetica,sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f4f9;padding:28px 12px;">
+    <tr><td align="center">
+      <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(20,22,31,.08);">
+
+        <!-- header -->
+        <tr><td style="background:#14161f;padding:26px 30px;">
+          <table role="presentation" cellpadding="0" cellspacing="0"><tr>
+            <td style="vertical-align:middle;padding-right:14px;">
+              <img src="https://raw.githubusercontent.com/OnkarDevkar/MY_PORTFOLIO-/main/assets/img/logo.png" width="48" height="48" alt="Onkar Devkar" style="display:block;border-radius:12px;border:0;">
+            </td>
+            <td style="vertical-align:middle;">
+              <div style="color:#ffffff;font-size:20px;font-weight:bold;line-height:1.2;">Onkar Devkar</div>
+              <div style="color:#ffa23a;font-size:13px;line-height:1.4;">New portfolio message</div>
+            </td>
+          </tr></table>
+        </td></tr>
+        <tr><td style="height:4px;background:linear-gradient(90deg,#ff7a1a,#ffb347);font-size:0;line-height:0;">&nbsp;</td></tr>
+
+        <!-- body -->
+        <tr><td style="padding:30px;">
+          <h1 style="margin:0 0 6px;font-size:22px;color:#14161f;">{{subject}}</h1>
+          <p style="margin:0 0 24px;font-size:13px;color:#7a8097;">Received {{time}}</p>
+
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f6f7fb;border-radius:12px;margin-bottom:22px;">
+            <tr><td style="padding:16px 18px;font-size:14px;color:#5b6072;">
+              <div style="margin-bottom:8px;"><b style="color:#14161f;">From:</b> {{name}}</div>
+              <div><b style="color:#14161f;">Email:</b> <a href="mailto:{{email}}" style="color:#ff6a00;text-decoration:none;">{{email}}</a></div>
+            </td></tr>
+          </table>
+
+          <div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#ff6a00;font-weight:bold;margin-bottom:8px;">Message</div>
+          <div style="font-size:15px;line-height:1.7;color:#2c3040;border-left:4px solid #ff7a1a;padding:4px 0 4px 16px;white-space:pre-wrap;">{{message}}</div>
+
+          <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:28px;"><tr><td style="background:#ff7a1a;border-radius:50px;">
+            <a href="mailto:{{email}}?subject=Re: {{subject}}" style="display:inline-block;padding:13px 28px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;">Reply to {{name}}</a>
+          </td></tr></table>
+        </td></tr>
+
+        <!-- footer -->
+        <tr><td style="background:#f6f7fb;padding:18px 30px;text-align:center;font-size:12px;color:#7a8097;">
+          Sent from your portfolio contact form &middot; <a href="https://github.com/OnkarDevkar/MY_PORTFOLIO-" style="color:#ff6a00;text-decoration:none;">Onkar Devkar</a>
+        </td></tr>
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>
