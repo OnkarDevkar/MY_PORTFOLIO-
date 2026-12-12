@@ -1,2163 +1,438 @@
 <!DOCTYPE html>
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Onkar Devkar - Business Intelligence Analyst & Data Visualization Specialist</title>
   <meta name="description" content="Onkar Devkar - Business Intelligence Analyst & Data Visualization Specialist specializing in Power BI, Tableau, Excel, and SQL">
   <meta name="keywords" content="Business Intelligence, Data Visualization, Power BI, Tableau, SQL, Data Analysis, Dashboard Development">
-
-  <!-- Favicons -->
+  <meta name="theme-color" content="#0b0d14">
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
-
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-  <!-- Responsive CSS File -->
-  <link href="assets/css/responsive.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Selecao
-  * Template URL: https://bootstrapmade.com/selecao-bootstrap-template/
-  * Updated: Aug 07 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <link href="assets/css/site.css" rel="stylesheet">
+  <script>
+    // apply saved theme before paint to avoid a flash
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
 </head>
 
-<bo class="index-page">
+<body>
+  <div id="progress" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
- <header id="header" class="header d-flex align-items-center fixed-top">
-  <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-    <a href="index.html" class="logo d-flex align-items-center">
-      <!-- Uncomment the line below if you also wish to use an image logo -->
-      <!-- <img src="assets/img/logo.png" alt="Onkar Devkar Logo"> -->
-      <h1 class="sitename">Onkar Devkar</h1>
-    </a>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active">Home</a></li>
+  <!-- ============ NAV ============ -->
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a href="#top" class="brand"><span class="brand-mark">O</span><span class="brand-name">Onkar Devkar</span></a>
+      <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li>
-          <div class="social-links d-flex align-items-center">
-            <a href="mailto:onkar.devkar@email.com" class="email"><i class="bi bi-envelope"></i></a>
-            <a href="https://www.linkedin.com/in/onkar-devkar-318a54348/" class="linkedin"><i class="bi bi-linkedin"></i></a>
-            <a href="https://github.com/onkarmininath44" class="github"><i class="bi bi-github"></i></a>
-          </div>
-        </li>
-        <li>
-          <a href="https://drive.google.com/file/d/1tmPdCQMXCJkSnNcppUEb35-BFvXU1A8E/view?usp=drivesdk">
-            <button class="btnnn">Download CV</button>
-          </a>
-        </li>
       </ul>
-      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle light or dark theme"><i class="bi bi-moon-stars"></i></button>
+        <a class="btn btn-primary btn-sm cv-btn" href="https://drive.google.com/file/d/1tmPdCQMXCJkSnNcppUEb35-BFvXU1A8E/view?usp=drivesdk" target="_blank" rel="noopener"><i class="bi bi-download"></i> CV</a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i class="bi bi-list"></i></button>
+      </div>
     </nav>
+  </header>
 
-  </div>
-</header>
-
-  <main class="main">
-
-    <!-- Hero Section -->
-   <section id="hero" class="hero section dark-background text-white">
-
-  <div id="hero-carousel" data-bs-interval="5000" class="container carousel carousel-fade" data-bs-ride="carousel">
-
-    <!-- Slide 1 -->
-    <div class="carousel-item active">
-      <div class="carousel-container text-center">
-        <h3 class="animate__animated animate__fadeInDown display-4 fw-bold">Transform Your Data Into <span class="text-orange">Actionable Business Insights</span></h3>
-        <p class="animate__animated animate__fadeInUp fs-5">Business Intelligence Analyst & Data Visualization Specialist</p>
-        <p class="animate__animated animate__fadeInUp">Hi, I'm Onkar Devkar, a Business Intelligence specialist who helps companies unlock the power of their data. I transform complex datasets into clear, interactive dashboards that drive smarter business decisions.</p>
-        <div class="animate__animated animate__fadeInUp mt-4">
-          <p><i class="bi bi-check-circle-fill text-orange me-2"></i> 1+ years of experience in Business Intelligence and Data Analytics</p>
-          <p><i class="bi bi-check-circle-fill text-orange me-2"></i> Expertise in Power BI, Tableau, Excel, and SQL</p>
-          <p><i class="bi bi-check-circle-fill text-orange me-2"></i> Proven track record of delivering measurable business results</p>
-          <p><i class="bi bi-check-circle-fill text-orange me-2"></i> Quick turnaround time with 100% client satisfaction focus</p>
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="chip reveal"><span class="dot"></span> Available for new projects</span>
+          <h1 class="reveal" style="--d:80ms">Turning data into <span class="grad" id="rotator">actionable insights</span></h1>
+          <p class="lead reveal" style="--d:160ms">Hi, I'm <strong>Onkar Devkar</strong>, a Business Intelligence Analyst &amp; Data Visualization Specialist. I turn complex datasets into clear, interactive dashboards that drive smarter business decisions.</p>
+          <div class="hero-cta reveal" style="--d:240ms">
+            <a href="#contact" class="btn btn-primary magnetic">Get Started <i class="bi bi-arrow-right"></i></a>
+            <a href="#projects" class="btn btn-ghost magnetic">View my work</a>
+          </div>
+          <dl class="stats reveal" style="--d:320ms">
+            <div><dt><span class="count" data-to="6">0</span>+</dt><dd>Projects built</dd></div>
+            <div><dt><span class="count" data-to="11">0</span>+</dt><dd>Tools &amp; platforms</dd></div>
+            <div><dt>3–7</dt><dd>Days typical delivery</dd></div>
+          </dl>
         </div>
-        <p class="animate__animated animate__fadeInUp mt-3 fw-bold">Ready to turn your data into your competitive advantage?</p>
-        <a href="#contact" class="btn btn-outline-light btn-lg mt-3 animate__animated animate__fadeInUp">Get Started</a>
+
+        <!-- animated dashboard mock -->
+        <div class="hero-visual reveal" style="--d:200ms" aria-hidden="true">
+          <div class="dash tilt">
+            <div class="dash-top"><i></i><i></i><i></i><span>Sales Overview</span></div>
+            <div class="kpis">
+              <div class="kpi"><small>Revenue</small><b>$248K</b><em class="up">▲ 12.4%</em></div>
+              <div class="kpi"><small>Orders</small><b>3,482</b><em class="up">▲ 8.1%</em></div>
+              <div class="kpi"><small>Churn</small><b>2.3%</b><em class="down">▼ 0.6%</em></div>
+            </div>
+            <div class="dash-body">
+              <div class="panel">
+                <svg viewBox="0 0 300 120" class="line">
+                  <defs><linearGradient id="lg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".35"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs>
+                  <path class="area" d="M0 95 C30 80 45 88 70 62 S120 70 150 48 S210 54 235 28 S285 20 300 10 V120 H0Z" fill="url(#lg)"/>
+                  <path class="stroke" d="M0 95 C30 80 45 88 70 62 S120 70 150 48 S210 54 235 28 S285 20 300 10" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="panel bars">
+                <i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:55%"></i><i style="--h:88%"></i><i style="--h:62%"></i><i style="--h:96%"></i>
+              </div>
+              <div class="panel donut-panel">
+                <svg viewBox="0 0 42 42" class="donut"><circle cx="21" cy="21" r="15.9" fill="none" stroke="var(--line)" stroke-width="6"/><circle class="seg" cx="21" cy="21" r="15.9" fill="none" stroke="var(--accent)" stroke-width="6" stroke-dasharray="68 32" stroke-linecap="round" transform="rotate(-90 21 21)"/></svg>
+                <span>68%</span>
+              </div>
+            </div>
+          </div>
+          <div class="float-badge b1"><i class="bi bi-bar-chart-fill"></i> Power BI</div>
+          <div class="float-badge b2"><i class="bi bi-database-fill"></i> SQL</div>
+          <div class="float-badge b3"><i class="bi bi-file-earmark-excel-fill"></i> Excel</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About"><i class="bi bi-mouse"></i></a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Power BI</span><span>Tableau</span><span>Excel</span><span>SQL</span><span>Python</span><span>R</span><span>SQL Server</span><span>MySQL</span><span>Google Analytics</span><span>Salesforce</span><span>SharePoint</span>
+        <span>Power BI</span><span>Tableau</span><span>Excel</span><span>SQL</span><span>Python</span><span>R</span><span>SQL Server</span><span>MySQL</span><span>Google Analytics</span><span>Salesforce</span><span>SharePoint</span>
       </div>
     </div>
 
-    <!-- Slide 2 -->
-    <div class="carousel-item">
-      <div class="carousel-container text-center">
-        <h3 class="animate__animated animate__fadeInDown">Business Intelligence Solutions</h3>
-        <p class="animate__animated animate__fadeInUp">From interactive dashboards to comprehensive data analysis, I provide the tools you need to make informed business decisions.</p>
-        <a href="#services" class="btn btn-outline-light btn-lg mt-3 animate__animated animate__fadeInUp">Explore Services</a>
-      </div>
-    </div>
-
-    <!-- Slide 3 -->
-    <div class="carousel-item">
-      <div class="carousel-container text-center">
-        <h3 class="animate__animated animate__fadeInDown">Data-Driven Success</h3>
-        <p class="animate__animated animate__fadeInUp">Let's collaborate to transform your business data into actionable insights that drive growth and efficiency.</p>
-        <a href="https://www.linkedin.com/in/onkar-devkar-318a54348/" class="btn btn-light btn-lg mt-3 animate__animated animate__fadeInUp">Let's Connect</a>
-      </div>
-    </div>
-
-    <!-- Carousel Controls -->
-    <a class="carousel-control-prev" href="#hero-carousel" role="button" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon bi bi-chevron-left" aria-hidden="true"></span>
-    </a>
-    <a class="carousel-control-next" href="#hero-carousel" role="button" data-bs-slide="next">
-      <span class="carousel-control-next-icon bi bi-chevron-right" aria-hidden="true"></span>
-    </a>
-
-  </div>
-
-  <!-- Waves SVG -->
-  <svg class="hero-waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none">
-    <defs>
-      <path id="wave-path" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18v44h-352z"></path>
-    </defs>
-    <g class="wave1"><use xlink:href="#wave-path" x="50" y="3" /></g>
-    <g class="wave2"><use xlink:href="#wave-path" x="50" y="0" /></g>
-    <g class="wave3"><use xlink:href="#wave-path" x="50" y="9" /></g>
-  </svg>
-
-</section>
-
-
-    <!-- About Section -->
- <section id="about" class="about section bg-white text-dark py-5">
-
-  <!-- Section Title -->
-  <div class="container section-title text-center" data-aos="fade-up">
-    <h3 style="color: #ff6600;">About Me</h3>
-    <p class="text-muted">Business Intelligence Specialist & Data Visualization Expert</p>
-  </div>
-
-  <div class="container">
-
-    <div class="row gy-4 align-items-center">
-
-      <!-- Left Column -->
-      <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
-        <p>
-          I'm <strong>Onkar Devkar</strong>, a Business Intelligence specialist who helps companies unlock the power of their data. With over 3 years of experience in Business Intelligence and Data Analytics, I transform complex datasets into clear, interactive dashboards that drive smarter business decisions.</p>
-        <ul class="list-unstyled">
-          <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Expert in Power BI, Tableau, Excel, and SQL</li>
-          <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Specialized in creating interactive, real-time dashboards</li>
-          <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Proven track record of delivering measurable business results</li>
-          <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Quick turnaround time with 100% client satisfaction focus</li>
-        </ul>
-      </div>
-
-      <!-- Right Column -->
-      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-        <p>
-          My approach combines technical expertise with business acumen to deliver solutions that not only look great but also provide actionable insights. I believe that effective data visualization is about telling a compelling story that drives strategic decision-making.</p>
-        <p>
-          Whether you need comprehensive business intelligence dashboards, detailed data analysis, process optimization, or custom analytics solutions, I'm here to help you transform your data into your competitive advantage.</p>
-        <a href="#contact" class="read-more text-orange fw-bold">
-          <span>Let's Work Together</span>
-          <i class="bi bi-arrow-right ms-1"></i>
-        </a>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-
-    <!-- Features Section -->
-  
-
-<!-- Call To Action Section -->
-<section id="call-to-action" class="call-to-action section py-5 dark-background">
-  <style>
-    .call-to-action {
-      background: linear-gradient(rgba(40, 58, 90, 0.9), rgba(40, 58, 90, 0.9)), url("assets/img/cta-bg.jpg") fixed center center;
-      background-size: cover;
-      padding: 80px 0;
-    }
-    
-    .call-to-action h3 {
-      color: #fff;
-      font-size: 28px;
-      font-weight: 700;
-      margin-bottom: 20px;
-    }
-    
-    .call-to-action p {
-      color: #fff;
-      margin-bottom: 30px;
-    }
-    
-    .cta-steps {
-      background-color: rgba(255, 255, 255, 0.1);
-      border-radius: 10px;
-      padding: 25px;
-      margin-bottom: 30px;
-    }
-    
-    .cta-step {
-      display: flex;
-      align-items: center;
-      margin-bottom: 15px;
-    }
-    
-    .cta-step-number {
-      background-color: #ff6600;
-      color: white;
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: bold;
-      margin-right: 15px;
-      flex-shrink: 0;
-    }
-    
-    .cta-step-text {
-      color: #fff;
-    }
-    
-    .cta-btn {
-      font-family: "Raleway", sans-serif;
-      text-transform: uppercase;
-      font-weight: 600;
-      font-size: 16px;
-      letter-spacing: 1px;
-      display: inline-block;
-      padding: 12px 30px;
-      border-radius: 50px;
-      transition: 0.3s;
-      line-height: 1;
-      color: white;
-      background: #ff6600;
-      border: 2px solid #ff6600;
-    }
-    
-    .cta-btn:hover {
-      background: transparent;
-      color: #fff;
-      border-color: #fff;
-      text-decoration: none;
-    }
-    
-    .contact-info {
-      margin-top: 30px;
-    }
-    
-    .contact-info a {
-      color: #fff;
-      display: block;
-      margin-bottom: 10px;
-      transition: 0.3s;
-    }
-    
-    .contact-info a:hover {
-      color: #ff6600;
-      text-decoration: none;
-    }
-    
-    .contact-info i {
-      margin-right: 10px;
-      color: #ff6600;
-    }
-  </style>
-
-  <div class="container">
-    <div class="row" data-aos="zoom-in">
-      <div class="col-lg-8">
-        <h3>Ready to Unlock Your Data's Potential?</h3>
-        <p>Let's discuss how I can help transform your business with powerful data insights.</p>
-        
-        <div class="cta-steps">
-          <h4 style="color: #fff; margin-bottom: 20px;">Get Started Today:</h4>
-          <div class="cta-step">
-            <div class="cta-step-number">1</div>
-            <div class="cta-step-text"><strong>Free Consultation:</strong> 30-minute discussion about your needs</div>
-          </div>
-          <div class="cta-step">
-            <div class="cta-step-number">2</div>
-            <div class="cta-step-text"><strong>Custom Proposal:</strong> Tailored solution with timeline and pricing</div>
-          </div>
-          <div class="cta-step">
-            <div class="cta-step-number">3</div>
-            <div class="cta-step-text"><strong>Project Delivery:</strong> High-quality results with ongoing support</div>
-          </div>
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="sec-head reveal"><span class="eyebrow">About me</span><h2>Business Intelligence specialist &amp; data visualization expert</h2></header>
+        <div class="bento about-bento">
+          <article class="card span-2 reveal">
+            <p>I'm <strong>Onkar Devkar</strong>, a Business Intelligence specialist who helps companies unlock the power of their data. With over 3 years of experience in Business Intelligence and Data Analytics, I transform complex datasets into clear, interactive dashboards that drive smarter business decisions.</p>
+            <p>My approach combines technical expertise with business acumen to deliver solutions that not only look great but also provide actionable insights. I believe that effective data visualization is about telling a compelling story that drives strategic decision-making.</p>
+            <p>Whether you need comprehensive business intelligence dashboards, detailed data analysis, process optimization, or custom analytics solutions, I'm here to help you transform your data into your competitive advantage.</p>
+            <a href="#contact" class="link-arrow">Let's work together <i class="bi bi-arrow-right"></i></a>
+          </article>
+          <article class="card reveal" style="--d:100ms">
+            <ul class="ticks">
+              <li>Expert in Power BI, Tableau, Excel, and SQL</li>
+              <li>Specialized in interactive, real-time dashboards</li>
+              <li>Proven track record of measurable business results</li>
+              <li>Quick turnaround with 100% client satisfaction focus</li>
+            </ul>
+          </article>
         </div>
       </div>
-      
-      <div class="col-lg-4">
-        <div class="contact-info">
-          <h4 style="color: #fff; margin-bottom: 20px;">Contact Me:</h4>
-          <a href="mailto:onkar.devkar@email.com"><i class="fas fa-envelope"></i> onkardevkar444@gmail.com</a>
-          <a href="#"><i class="fas fa-comment"></i> Available for immediate discussion</a>
-          <a href="#contact"><i class="fas fa-calendar"></i> Schedule a Call</a>
-        </div>
-        
-        <div class="text-center mt-4">
-          <a href="#contact" class="cta-btn">Get Started</a>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section alt" id="services">
+      <div class="container">
+        <header class="sec-head reveal"><span class="eyebrow">Services</span><h2>What I can do for your business</h2><p>Specialized services to transform your data into actionable insights.</p></header>
+        <div class="grid g3">
+          <article class="card service reveal tilt"><div class="ico"><i class="bi bi-bar-chart-line"></i></div><h3>Business Intelligence Dashboards</h3><p>Interactive, real-time dashboards that give you instant insight into your business performance.</p><ul><li>Power BI &amp; Tableau development</li><li>KPI tracking and monitoring</li><li>Executive reporting solutions</li></ul></article>
+          <article class="card service reveal tilt" style="--d:80ms"><div class="ico"><i class="bi bi-graph-up-arrow"></i></div><h3>Data Analysis &amp; Reporting</h3><p>Transform raw data into actionable insights that drive business growth.</p><ul><li>Sales performance analysis</li><li>Financial reporting automation</li><li>Market trend analysis</li><li>Customer behavior insights</li></ul></article>
+          <article class="card service reveal tilt" style="--d:160ms"><div class="ico"><i class="bi bi-gear-wide-connected"></i></div><h3>Process Optimization</h3><p>Streamline your reporting processes and eliminate manual work.</p><ul><li>Automated report generation</li><li>Data pipeline setup</li><li>Excel to BI migration</li><li>Process documentation</li></ul></article>
+          <article class="card service reveal tilt"><div class="ico"><i class="bi bi-puzzle"></i></div><h3>Custom Solutions</h3><p>Tailored analytics solutions designed for your specific business needs.</p><ul><li>Industry-specific dashboards</li><li>Custom data visualizations</li><li>Integration with existing systems</li><li>Training and support</li></ul></article>
+          <article class="card service reveal tilt" style="--d:80ms"><div class="ico"><i class="bi bi-funnel"></i></div><h3>Data Collection &amp; Cleaning</h3><p>Extract data from Excel, databases, APIs and the web, then clean and structure it for analysis.</p><ul><li>Remove duplicates &amp; handle missing values</li><li>Ensure data quality</li></ul></article>
+          <article class="card service reveal tilt" style="--d:160ms"><div class="ico"><i class="bi bi-speedometer2"></i></div><h3>Data Visualization &amp; Performance</h3><p>Visual storytelling for faster decision-making, with custom reports, charts and KPIs in Power BI or Excel.</p><ul><li>Interactive dashboards</li><li>Custom charts, KPIs &amp; insights</li></ul></article>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="sec-head reveal"><span class="eyebrow">Technical skills</span><h2>Expertise that drives data-driven success</h2></header>
+        <div class="tabs reveal" role="tablist" aria-label="Skill categories">
+          <button class="tab active" role="tab" data-tab="bi" aria-selected="true">Business Intelligence</button>
+          <button class="tab" role="tab" data-tab="data" aria-selected="false">Data &amp; Analytics</button>
+          <button class="tab" role="tab" data-tab="db" aria-selected="false">Databases &amp; Platforms</button>
+        </div>
 
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <style>
-    :root {
-      --primary: #ff6b00;
-      --primary-light: #ff8c33;
-      --dark: #1a1a2e;
-      --light: #f8f9fa;
-      --gray: #6c757d;
-      --light-gray: #e9ecef;
-      --card-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
-      --transition: all 0.3s ease;
-    }
-    
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    .btnnn{
-
-      color: black;
-      padding: 10px;
-      border: 1px solid white;
-      border-radius: 30px;
-    }
-
-    .btnnn:hover{
-      border: 2px solid orangered;
-    }
-    
-    body {
-      font-family: 'Poppins', sans-serif;
-      color: #333;
-      background-color: #fff;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-    
-    .container {
-      width: 90%;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 15px;
-    }
-    
-    section {
-      padding: 80px 0;
-      position: relative;
-    }
-    
-    .section-title {
-      text-align: center;
-      margin-bottom: 50px;
-    }
-    
-    .section-title h3 {
-      font-size: 2.5rem;
-      margin-bottom: 15px;
-      position: relative;
-      display: inline-block;
-    }
-    
-    .section-title h3::after {
-      content: '';
-      position: absolute;
-      bottom: -10px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 70px;
-      height: 4px;
-      background: var(--primary);
-      border-radius: 2px;
-    }
-    
-    .section-title p {
-      color: var(--gray);
-      font-size: 1.1rem;
-      margin-top: 20px;
-    }
-    
-    .text-orange {
-      color: var(--primary);
-    }
-    
-    .btn {
-      display: inline-block;
-      padding: 12px 28px;
-      border-radius: 30px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: var(--transition);
-      cursor: pointer;
-      font-size: 1rem;
-    }
-    
-    .btn-orange {
-      background: var(--primary);
-      color: white;
-      border: none;
-    }
-    
-    .btn-orange:hover {
-      background: var(--primary-light);
-      transform: translateY(-3px);
-      box-shadow: 0 10px 20px rgba(255, 107, 0, 0.2);
-    }
-    
-    .btn-outline {
-      border: 2px solid var(--primary);
-      color: var(--primary);
-      background: transparent;
-    }
-    
-    .btn-outline:hover {
-      background: var(--primary);
-      color: white;
-    }
-    
-    /* Skills Section */
-    .skills {
-      background-color: var(--light);
-    }
-    
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 25px;
-    }
-    
-    .skill-card {
-      background: white;
-      border-radius: 12px;
-      padding: 25px;
-      text-align: center;
-      transition: var(--transition);
-      box-shadow: var(--card-shadow);
-      border: 1px solid var(--light-gray);
-    }
-    
-    .skill-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
-      border-color: var(--primary-light);
-    }
-    
-    .skill-icon {
-      width: 60px;
-      height: 60px;
-      background: rgba(255, 107, 0, 0.1);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 20px;
-      color: var(--primary);
-      font-size: 24px;
-    }
-    
-    .skill-card h3 {
-      font-size: 1.3rem;
-      margin-bottom: 15px;
-    }
-    
-    .progress-container {
-      background: var(--light-gray);
-      border-radius: 10px;
-      height: 10px;
-      margin-top: 15px;
-      overflow: hidden;
-    }
-    
-    .progress-bar {
-      height: 100%;
-      border-radius: 10px;
-      background: linear-gradient(90deg, var(--primary), var(--primary-light));
-      position: relative;
-      transition: width 1.2s ease;
-    }
-    
-    .progress-value {
-      position: absolute;
-      right: 10px;
-      top: -25px;
-      color: var(--primary);
-      font-size: 13px;
-      font-weight: 600;
-    }
-    
-    /* Projects Section */
-    .projects {
-      background-color: white;
-    }
-    
-    .projects-filter {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 40px;
-    }
-    
-    .filter-btn {
-      padding: 8px 20px;
-      border-radius: 30px;
-      background: transparent;
-      border: 1px solid var(--light-gray);
-      color: var(--gray);
-      font-weight: 500;
-      cursor: pointer;
-      transition: var(--transition);
-    }
-    
-    .filter-btn.active,
-    .filter-btn:hover {
-      background: var(--primary);
-      color: white;
-      border-color: var(--primary);
-    }
-    
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 30px;
-    }
-    
-    .project-card {
-      background: white;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: var(--card-shadow);
-      transition: var(--transition);
-    }
-    
-    .project-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
-    }
-    
-    .project-img {
-      height: 180px;
-      overflow: hidden;
-    }
-    
-    .project-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.5s ease;
-    }
-    
-    .project-card:hover .project-img img {
-      transform: scale(1.05);
-    }
-    
-    .project-content {
-      padding: 20px;
-    }
-    
-    .project-category {
-      display: inline-block;
-      background: rgba(255, 107, 0, 0.1);
-      color: var(--primary);
-      padding: 5px 12px;
-      border-radius: 30px;
-      font-size: 0.85rem;
-      margin-bottom: 12px;
-    }
-    
-    .project-content h3 {
-      font-size: 1.3rem;
-      margin-bottom: 10px;
-    }
-    
-    .project-content p {
-      color: var(--gray);
-      font-size: 0.95rem;
-      margin-bottom: 20px;
-    }
-    
-    /* Experience Section */
-    .experience {
-      background-color: var(--light);
-    }
-    
-    .timeline {
-      position: relative;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    
-    .timeline::after {
-      content: '';
-      position: absolute;
-      width: 4px;
-      background-color: var(--light-gray);
-      top: 0;
-      bottom: 0;
-      left: 50%;
-      margin-left: -2px;
-      border-radius: 2px;
-    }
-    
-    .timeline-item {
-      padding: 20px 40px;
-      position: relative;
-      width: 50%;
-      box-sizing: border-box;
-      margin-bottom: 30px;
-    }
-    
-    .timeline-item::after {
-      content: '';
-      position: absolute;
-      width: 18px;
-      height: 18px;
-      background-color: white;
-      border: 3px solid var(--primary);
-      top: 22px;
-      border-radius: 50%;
-      z-index: 1;
-    }
-    
-    .timeline-item.left {
-      left: 0;
-    }
-    
-    .timeline-item.right {
-      left: 50%;
-    }
-    
-    .timeline-item.left::after {
-      right: -9px;
-    }
-    
-    .timeline-item.right::after {
-      left: -9px;
-    }
-    
-    .timeline-content {
-      padding: 25px;
-      background-color: white;
-      position: relative;
-      border-radius: 12px;
-      box-shadow: var(--card-shadow);
-      transition: var(--transition);
-    }
-    
-    .timeline-content:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-    }
-    
-    .timeline-period {
-      display: inline-block;
-      background: var(--primary);
-      color: white;
-      padding: 5px 15px;
-      border-radius: 30px;
-      font-size: 0.9rem;
-      margin-bottom: 15px;
-    }
-    
-    .timeline-content h3 {
-      font-size: 1.25rem;
-      margin-bottom: 10px;
-    }
-    
-    .timeline-content h4 {
-      font-size: 1.05rem;
-      margin-bottom: 15px;
-      color: var(--gray);
-      font-weight: 500;
-    }
-    
-    
-    
-    /* Responsive */
-    @media (max-width: 991px) {
-      .timeline::after {
-        left: 31px;
-      }
-      
-      .timeline-item {
-        width: 100%;
-        padding-left: 70px;
-        padding-right: 25px;
-      }
-      
-      .timeline-item.right {
-        left: 0;
-      }
-      
-      .timeline-item.left::after, 
-      .timeline-item.right::after {
-        left: 21px;
-      }
-    }
-    
-    @media (max-width: 768px) {
-      .hero h1 {
-        font-size: 2.5rem;
-      }
-      
-      .section-title h3 {
-        font-size: 2rem;
-      }
-      
-      .nav-links {
-        display: none;
-      }
-    }
-    
-  </style>
-
-  
-
-  <!-- Skills Section -->
-  <section id="skills" class="skills section py-5">
-    <style>
-      .skills-category {
-        margin-bottom: 40px;
-      }
-      
-      .skills-category h4 {
-        color: #ff6600;
-        font-size: 1.4rem;
-        margin-bottom: 20px;
-        padding-bottom: 10px;
-        border-bottom: 2px solid #f0f0f0;
-      }
-      
-      .skills-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-        gap: 25px;
-        margin-bottom: 30px;
-      }
-      
-      .skill-card {
-        background-color: #fff;
-        border-radius: 10px;
-        padding: 25px;
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-        transition: all 0.3s ease;
-      }
-      
-      .skill-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 8px 25px rgba(255, 102, 0, 0.15);
-      }
-      
-      .skill-icon {
-        font-size: 2.5rem;
-        color: #ff6600;
-        margin-bottom: 15px;
-      }
-      
-      .skill-card h3 {
-        font-size: 1.2rem;
-        margin-bottom: 10px;
-        color: #333;
-      }
-      
-      .skill-level {
-        display: inline-block;
-        background-color: #f8f9fa;
-        padding: 5px 10px;
-        border-radius: 20px;
-        font-size: 0.85rem;
-        color: #666;
-        margin-bottom: 15px;
-      }
-      
-      .industry-experience {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        margin-top: 30px;
-      }
-      
-      .industry-badge {
-        background-color: #f8f9fa;
-        color: #333;
-        padding: 8px 15px;
-        border-radius: 20px;
-        font-size: 0.9rem;
-        display: inline-block;
-        transition: all 0.3s ease;
-      }
-      
-      .industry-badge:hover {
-        background-color: #ff6600;
-        color: white;
-      }
-    </style>
-
-    <div class="container">
-      <div class="section-title text-center" data-aos="fade-up">
-        <h3 style="color: #ff6600;">Technical Skills</h3>
-        <p class="text-muted">Expertise that drives data-driven success</p>
-      </div>
-      
-      <div class="row" data-aos="fade-up">
-        <!-- BI Tools Category -->
-        <div class="col-lg-12 skills-category">
-          <h4>Business Intelligence Tools</h4>
-          <div class="skills-grid">
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fas fa-chart-bar"></i>
-              </div>
-              <h3>Power BI</h3>
-              <span class="skill-level">Advanced</span>
-              <p>Expert in DAX, Power Query, and creating custom visuals for interactive dashboards.</p>
+        <div class="tab-panels">
+          <div class="panel-tab active" id="tab-bi">
+            <div class="grid g3">
+              <article class="card skill"><div class="skill-head"><i class="bi bi-bar-chart-fill"></i><h3>Power BI</h3><span class="pill">Advanced</span></div><p>Expert in DAX, Power Query, and creating custom visuals for interactive dashboards.</p><div class="meter"><i style="--w:85%"></i></div></article>
+              <article class="card skill"><div class="skill-head"><i class="bi bi-pie-chart-fill"></i><h3>Tableau</h3><span class="pill">Intermediate</span></div><p>Proficient in dashboard creation, calculations, and data visualization techniques.</p><div class="meter"><i style="--w:65%"></i></div></article>
+              <article class="card skill"><div class="skill-head"><i class="bi bi-file-earmark-excel-fill"></i><h3>Excel</h3><span class="pill">Expert</span></div><p>Advanced skills in pivot tables, VBA, and complex formulas for data analysis.</p><div class="meter"><i style="--w:92%"></i></div></article>
             </div>
-            
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fas fa-chart-pie"></i>
-              </div>
-              <h3>Tableau</h3>
-              <span class="skill-level">Intermediate</span>
-              <p>Proficient in dashboard creation, calculations, and data visualization techniques.</p>
+          </div>
+          <div class="panel-tab" id="tab-data">
+            <div class="grid g3">
+              <article class="card skill"><div class="skill-head"><i class="bi bi-database-fill"></i><h3>SQL</h3><span class="pill">Advanced</span></div><p>Expert in complex queries, stored procedures, and database optimization.</p><div class="meter"><i style="--w:85%"></i></div></article>
+              <article class="card skill"><div class="skill-head"><i class="bi bi-code-slash"></i><h3>Python</h3><span class="pill">Intermediate</span></div><p>Proficient with Pandas, Matplotlib, and data analysis libraries.</p><div class="meter"><i style="--w:65%"></i></div></article>
+              <article class="card skill"><div class="skill-head"><i class="bi bi-calculator-fill"></i><h3>R</h3><span class="pill">Basic</span></div><p>Fundamental knowledge of statistical analysis and data visualization.</p><div class="meter"><i style="--w:40%"></i></div></article>
             </div>
-            
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fas fa-file-excel"></i>
-              </div>
-              <h3>Excel</h3>
-              <span class="skill-level">Expert</span>
-              <p>Advanced skills in pivot tables, VBA, and complex formulas for data analysis.</p>
+          </div>
+          <div class="panel-tab" id="tab-db">
+            <div class="grid g3">
+              <article class="card skill"><div class="skill-head"><i class="bi bi-server"></i><h3>Microsoft SQL Server</h3></div><p>Expert in database management, query optimization, and integration services.</p></article>
+              <article class="card skill"><div class="skill-head"><i class="bi bi-hdd-stack-fill"></i><h3>MySQL</h3></div><p>Proficient in database design, administration, and performance tuning.</p></article>
+              <article class="card skill"><div class="skill-head"><i class="bi bi-graph-up"></i><h3>Google Analytics</h3></div><p>Experienced in tracking, reporting, and analyzing website performance metrics.</p></article>
+              <article class="card skill"><div class="skill-head"><i class="bi bi-cloud-fill"></i><h3>Salesforce</h3></div><p>Skilled in CRM data analysis and reporting dashboard creation.</p></article>
+              <article class="card skill"><div class="skill-head"><i class="bi bi-folder-fill"></i><h3>SharePoint</h3></div><p>Experienced in document management and collaborative reporting solutions.</p></article>
+              <article class="card skill"><div class="skill-head"><i class="bi bi-diagram-3-fill"></i><h3>RDBMS Concepts</h3><span class="pill">75%</span></div><p>Database design, normalization, and indexing.</p><div class="meter"><i style="--w:75%"></i></div></article>
             </div>
           </div>
         </div>
-        
-        <!-- Data & Analytics Category -->
-        <div class="col-lg-12 skills-category">
-          <h4>Data & Analytics</h4>
-          <div class="skills-grid">
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fas fa-database"></i>
-              </div>
-              <h3>SQL</h3>
-              <span class="skill-level">Advanced</span>
-              <p>Expert in complex queries, stored procedures, and database optimization.</p>
-            </div>
-            
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fab fa-python"></i>
-              </div>
-              <h3>Python</h3>
-              <span class="skill-level">Intermediate</span>
-              <p>Proficient with Pandas, Matplotlib, and data analysis libraries.</p>
-            </div>
-            
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fas fa-calculator"></i>
-              </div>
-              <h3>R</h3>
-              <span class="skill-level">Basic</span>
-              <p>Fundamental knowledge of statistical analysis and data visualization.</p>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Databases & Platforms Category -->
-        <div class="col-lg-12 skills-category">
-          <h4>Databases & Platforms</h4>
-          <div class="skills-grid">
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fab fa-microsoft"></i>
-              </div>
-              <h3>Microsoft SQL Server</h3>
-              <p>Expert in database management, query optimization, and integration services.</p>
-            </div>
-            
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fas fa-server"></i>
-              </div>
-              <h3>MySQL</h3>
-              <p>Proficient in database design, administration, and performance tuning.</p>
-            </div>
-            
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fas fa-chart-line"></i>
-              </div>
-              <h3>Google Analytics</h3>
-              <p>Experienced in tracking, reporting, and analyzing website performance metrics.</p>
-            </div>
-            
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fas fa-cloud"></i>
-              </div>
-              <h3>Salesforce</h3>
-              <p>Skilled in CRM data analysis and reporting dashboard creation.</p>
-            </div>
-            
-            <div class="skill-card">
-              <div class="skill-icon">
-                <i class="fab fa-microsoft"></i>
-              </div>
-              <h3>SharePoint</h3>
-              <p>Experienced in document management and collaborative reporting solutions.</p>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Industry Experience -->
-        <div class="col-lg-12 skills-category">
-          <h4>Industry Experience</h4>
-          <div class="industry-experience">
-            <span class="industry-badge">Retail & E-commerce Analytics</span>
-            <span class="industry-badge">Financial Reporting</span>
-            <span class="industry-badge">Sales Performance Analysis</span>
-            <span class="industry-badge">Operations Optimization</span>
-          </div>
+
+        <div class="industry reveal">
+          <h3>Industry experience</h3>
+          <div class="chips"><span>Retail &amp; E-commerce Analytics</span><span>Financial Reporting</span><span>Sales Performance Analysis</span><span>Operations Optimization</span></div>
         </div>
       </div>
-    </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <header class="sec-head reveal"><span class="eyebrow">Projects</span><h2>Check out my recent work</h2></header>
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter active" data-f="all">All</button>
+          <button class="filter" data-f="analysis">Data Analysis</button>
+          <button class="filter" data-f="dash">Dashboards</button>
+          <button class="filter" data-f="biz">Business</button>
+        </div>
+        <div class="grid g3 projects">
+          <article class="card project reveal" data-cat="analysis">
+            <div class="cover c1"><i class="bi bi-database-check"></i><span>SQL</span></div>
+            <div class="body"><span class="pill">Analysis</span><h3>Retail Sales Data Analysis</h3>
+              <p>Extracted insights from a retail sales database using SQL: data cleaning, multi-table joins, and analytical queries uncovering top-selling products, sales by region, and rep performance.</p>
+              <div class="chips sm"><span>Joins</span><span>Aggregations</span><span>Subqueries &amp; CTEs</span><span>Window functions</span></div>
+              <a class="link-arrow" href="https://github.com/onkarmininath44/SQL-Portfolio-.git" target="_blank" rel="noopener">View details <i class="bi bi-arrow-up-right"></i></a></div>
+          </article>
+          <article class="card project reveal" data-cat="dash" style="--d:80ms">
+            <div class="cover c2"><i class="bi bi-bar-chart-line"></i><span>Dashboard</span></div>
+            <div class="body"><span class="pill">UI/UX Design</span><h3>Finance Dashboard</h3>
+              <p>Modern dashboard for financial analytics with interactive charts.</p>
+              <a class="link-arrow" href="https://github.com/onkarmininath44/DASHBOARD-DEVELOPMENT.git" target="_blank" rel="noopener">View details <i class="bi bi-arrow-up-right"></i></a></div>
+          </article>
+          <article class="card project reveal" data-cat="biz" style="--d:160ms">
+            <div class="cover c3"><i class="bi bi-diagram-2"></i><span>Strategy</span></div>
+            <div class="body"><span class="pill">Business Model</span><h3>Business Tracker</h3>
+              <p>Designed a complete business model framework for a startup idea using the Business Model Canvas and SWOT analysis to map the company's core structure and value delivery system.</p>
+              <a class="link-arrow" href="https://github.com/onkarmininath44/Business_Model" target="_blank" rel="noopener">Download <i class="bi bi-download"></i></a></div>
+          </article>
+          <article class="card project reveal" data-cat="analysis">
+            <div class="cover c4"><i class="bi bi-trophy"></i><span>Cricket</span></div>
+            <div class="body"><span class="pill">Data Analysis</span><h3>IPL Data Analysis</h3>
+              <p>Comprehensive analysis of IPL datasets with insights, trends, and visualizations for team and player performance.</p>
+              <a class="link-arrow" href="https://github.com/onkarmininath44/IPL-Data-Analysis-" target="_blank" rel="noopener">View details <i class="bi bi-arrow-up-right"></i></a></div>
+          </article>
+          <article class="card project reveal" data-cat="analysis" style="--d:80ms">
+            <div class="cover c5"><i class="bi bi-stars"></i><span>Python</span></div>
+            <div class="body"><span class="pill">Data Analysis</span><h3>Diwali Sales Analysis</h3>
+              <p>Comprehensive analysis of sales data during the Diwali festival with detailed visualizations and insights.</p>
+              <a class="link-arrow" href="https://github.com/onkarmininath44/Pythons-Libraries" target="_blank" rel="noopener">View details <i class="bi bi-arrow-up-right"></i></a></div>
+          </article>
+          <article class="card project reveal" data-cat="analysis" style="--d:160ms">
+            <div class="cover c6"><i class="bi bi-shop"></i><span>Retail</span></div>
+            <div class="body"><span class="pill">Data Analysis</span><h3>Vrinda Sales Analysis</h3>
+              <p>Analyzes the Diwali Sales dataset (Vrinda Store) to uncover customer insights and sales patterns.</p>
+              <a class="link-arrow" href="https://github.com/onkarmininath44/Vrinda-Sales-Analysis" target="_blank" rel="noopener">View details <i class="bi bi-arrow-up-right"></i></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CASE STUDIES ============ -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <header class="sec-head reveal"><span class="eyebrow">Case studies</span><h2>Real-world BI solutions that deliver results</h2></header>
+        <div class="tabs reveal" role="tablist" aria-label="Case studies">
+          <button class="tab active" role="tab" data-case="c-retail" aria-selected="true">Retail Sales Dashboard</button>
+          <button class="tab" role="tab" data-case="c-fin" aria-selected="false">Financial Analytics</button>
+        </div>
+
+        <div class="case active" id="c-retail">
+          <div class="case-grid">
+            <div class="card">
+              <h3>Retail Sales Performance Dashboard</h3>
+              <div class="meta"><span><b>Industry</b> Retail</span><span><b>Duration</b> 3 weeks</span><span><b>Tools</b> Power BI, SQL, Excel</span></div>
+              <h4>The challenge</h4><p>Client was spending 20+ hours weekly creating manual reports and struggled to identify sales trends quickly across multiple store locations and product categories.</p>
+              <h4>My solution</h4><p>Developed an automated Power BI dashboard that consolidates data from 5 different sources and provides real-time sales insights with drill-down capabilities by region, product, and time period.</p>
+              <h4>Key features</h4>
+              <ul class="ticks"><li>Real-time data refresh every 15 minutes</li><li>Interactive filters for region, product, and time period</li><li>Automated alert system for performance thresholds</li><li>Mobile-responsive design for on-the-go access</li></ul>
+            </div>
+            <div class="card results">
+              <h4>Results delivered</h4>
+              <div class="metric"><b>90%</b><span>Less reporting time: 20 hours to 2 hours per week</span></div>
+              <div class="metric"><b>60%</b><span>Faster decision-making</span></div>
+              <div class="metric"><b>$50K</b><span>Potential cost savings identified through trend analysis</span></div>
+              <p class="small">Increased team productivity by eliminating manual data entry.</p>
+              <blockquote>"Onkar's dashboard transformed how we understand our business. We can now make data-driven decisions in minutes, not days."<cite>NEELA</cite></blockquote>
             </div>
           </div>
         </div>
-        
-        <div class="skill-card">
-          <div class="skill-icon">
-            <i class="fas fa-cogs"></i>
-          </div>
-          <h3>RDBMS Concepts</h3>
-          <p>Database design, normalization, and indexing</p>
-          <div class="progress-container">
-            <div class="progress-bar" style="width: 75%">
-              <span class="progress-value">75%</span>
+
+        <div class="case" id="c-fin">
+          <div class="case-grid">
+            <div class="card">
+              <h3>Financial Analytics Dashboard</h3>
+              <div class="meta"><span><b>Industry</b> Finance</span><span><b>Duration</b> 4 weeks</span><span><b>Tools</b> Tableau, Python, SQL</span></div>
+              <h4>The challenge</h4><p>Financial institution needed to consolidate data from multiple systems to track performance metrics and identify growth opportunities while ensuring regulatory compliance.</p>
+              <h4>My solution</h4><p>Created a comprehensive Tableau dashboard suite that integrated data from 7 sources, providing a unified view of financial performance with automated compliance reporting.</p>
+              <h4>Key features</h4>
+              <ul class="ticks"><li>Daily data integration from multiple systems</li><li>Trend analysis with predictive forecasting</li><li>Compliance monitoring with automated alerts</li><li>Secure, role-based access controls</li></ul>
+            </div>
+            <div class="card results">
+              <h4>Results delivered</h4>
+              <div class="metric"><b>3 days</b><span>Faster monthly closing process</span></div>
+              <div class="metric"><b>35%</b><span>Improved forecast accuracy</span></div>
+              <div class="metric"><b>$120K</b><span>Cost-saving opportunities identified</span></div>
+              <p class="small">Eliminated 15 hours of manual compliance reporting weekly.</p>
+              <blockquote>"The financial dashboard Onkar created has become an essential tool for our executive team. The insights we've gained have directly contributed to our growth strategy."<cite>NEELA, CODTECH</cite></blockquote>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Why Choose Me Section -->
-  <section id="why-choose-me" class="why-choose-me section py-5 bg-light">
-    <style>
-      .why-choose-card {
-        background-color: #fff;
-        border-radius: 12px;
-        padding: 30px;
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-        transition: all 0.3s ease;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-      }
-      
-      .why-choose-card:hover {
-        transform: translateY(-8px);
-        box-shadow: 0 10px 25px rgba(255, 102, 0, 0.15);
-      }
-      
-      .why-choose-icon {
-        font-size: 2.5rem;
-        color: #ff6600;
-        margin-bottom: 20px;
-      }
-      
-      .why-choose-card h3 {
-        font-size: 1.4rem;
-        margin-bottom: 15px;
-        color: #333;
-      }
-      
-      .why-choose-card p {
-        color: #666;
-        line-height: 1.6;
-      }
-    </style>
-
-    <div class="container">
-      <div class="section-title text-center" data-aos="fade-up">
-        <h3 style="color: #ff6600;">Why Clients Choose Me</h3>
-        <p class="text-muted">Delivering value beyond expectations</p>
+    <!-- ============ WHY ============ -->
+    <section class="section alt" id="why">
+      <div class="container">
+        <header class="sec-head reveal"><span class="eyebrow">Why me</span><h2>Why clients choose me</h2><p>Delivering value beyond expectations.</p></header>
+        <div class="grid g3">
+          <article class="card why reveal"><div class="ico"><i class="bi bi-rocket-takeoff"></i></div><h3>Fast delivery</h3><p>Most projects completed within 3-7 days. I understand that business insights can't wait.</p></article>
+          <article class="card why reveal" style="--d:80ms"><div class="ico"><i class="bi bi-piggy-bank"></i></div><h3>Cost-effective solutions</h3><p>Enterprise-level results at freelancer prices. No overhead, just results.</p></article>
+          <article class="card why reveal" style="--d:160ms"><div class="ico"><i class="bi bi-bullseye"></i></div><h3>Business-focused approach</h3><p>I don't just create charts, I solve business problems. Every visualization tells a story that drives action.</p></article>
+          <article class="card why reveal"><div class="ico"><i class="bi bi-chat-dots"></i></div><h3>Excellent communication</h3><p>Regular updates, clear explanations, and always available for questions. English proficiency ensures smooth collaboration.</p></article>
+          <article class="card why reveal" style="--d:80ms"><div class="ico"><i class="bi bi-arrow-repeat"></i></div><h3>Post-delivery support</h3><p>Free revisions and 30-day support included with every project. Your success is my priority.</p></article>
+          <article class="card why reveal" style="--d:160ms"><div class="ico"><i class="bi bi-patch-check"></i></div><h3>Quality assurance</h3><p>Rigorous testing and validation ensure your dashboards are accurate, reliable, and user-friendly.</p></article>
+        </div>
       </div>
-      
-      <div class="row gy-4" data-aos="fade-up">
-        <!-- Fast Delivery -->
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-          <div class="why-choose-card">
-            <div class="why-choose-icon">
-              <i class="fas fa-rocket"></i>
-            </div>
-            <h3>🚀 Fast Delivery</h3>
-            <p>Most projects completed within 3-7 days. I understand that business insights can't wait.</p>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <header class="sec-head reveal"><span class="eyebrow">Testimonials</span><h2>What clients say</h2><p>Feedback from satisfied clients.</p></header>
+        <div class="slider reveal" id="slider">
+          <div class="slides">
+            <figure class="slide active"><blockquote>"Onkar delivered exactly what we needed - a comprehensive sales dashboard that gave us insights we never had before. The project was completed on time and within budget."</blockquote><figcaption><span class="avatar">NS</span><div><b>Neela Santosh Kumar</b><small>Mentor, CODTECH</small></div></figcaption></figure>
+            <figure class="slide"><blockquote>"Professional, responsive, and skilled. Onkar transformed our messy Excel reports into a beautiful, automated Power BI solution."</blockquote><figcaption><span class="avatar">RP</span><div><b>Raj Patel</b><small>Operations Director, RetailPlus</small></div></figcaption></figure>
+            <figure class="slide"><blockquote>"Outstanding work quality and great communication throughout the project. Highly recommend for any BI or analytics needs."</blockquote><figcaption><span class="avatar">N</span><div><b>Neela</b><small>CODTECH IT Solutions</small></div></figcaption></figure>
           </div>
-        </div>
-        
-        <!-- Cost-Effective Solutions -->
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-          <div class="why-choose-card">
-            <div class="why-choose-icon">
-              <i class="fas fa-coins"></i>
-            </div>
-            <h3>💰 Cost-Effective Solutions</h3>
-            <p>Deliver enterprise-level results at freelancer prices. No overhead, just results.</p>
-          </div>
-        </div>
-        
-        <!-- Business-Focused Approach -->
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-          <div class="why-choose-card">
-            <div class="why-choose-icon">
-              <i class="fas fa-bullseye"></i>
-            </div>
-            <h3>🎯 Business-Focused Approach</h3>
-            <p>I don't just create charts - I solve business problems. Every visualization tells a story that drives action.</p>
-          </div>
-        </div>
-        
-        <!-- Excellent Communication -->
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-          <div class="why-choose-card">
-            <div class="why-choose-icon">
-              <i class="fas fa-comments"></i>
-            </div>
-            <h3>📞 Excellent Communication</h3>
-            <p>Regular updates, clear explanations, and always available for questions. English proficiency ensures smooth collaboration.</p>
-          </div>
-        </div>
-        
-        <!-- Post-Delivery Support -->
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
-          <div class="why-choose-card">
-            <div class="why-choose-icon">
-              <i class="fas fa-sync-alt"></i>
-            </div>
-            <h3>🔄 Post-Delivery Support</h3>
-            <p>Free revisions and 30-day support included with every project. Your success is my priority.</p>
-          </div>
-        </div>
-        
-        <!-- Quality Assurance -->
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
-          <div class="why-choose-card">
-            <div class="why-choose-icon">
-              <i class="fas fa-award"></i>
-            </div>
-            <h3>✅ Quality Assurance</h3>
-            <p>Rigorous testing and validation ensure your dashboards are accurate, reliable, and user-friendly.</p>
+          <div class="slider-nav">
+            <button class="icon-btn" id="prev" aria-label="Previous testimonial"><i class="bi bi-arrow-left"></i></button>
+            <div class="dots" id="dots"></div>
+            <button class="icon-btn" id="next" aria-label="Next testimonial"><i class="bi bi-arrow-right"></i></button>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Testimonials Section -->
-  <section id="testimonials" class="testimonials section py-5">
-    <style>
-      .testimonial-card {
-        background-color: #fff;
-        border-radius: 12px;
-        padding: 30px;
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-        margin-bottom: 30px;
-        position: relative;
-      }
-      
-      .testimonial-card:before {
-        content: '\201C';
-        position: absolute;
-        top: 20px;
-        left: 20px;
-        font-size: 80px;
-        color: rgba(255, 102, 0, 0.1);
-        font-family: serif;
-        line-height: 1;
-      }
-      
-      .testimonial-content {
-        padding-left: 30px;
-        font-style: italic;
-        color: #555;
-        line-height: 1.8;
-        margin-bottom: 20px;
-      }
-      
-      .testimonial-author {
-        display: flex;
-        align-items: center;
-      }
-      
-      .testimonial-author img {
-        width: 60px;
-        height: 60px;
-        border-radius: 50%;
-        object-fit: cover;
-        margin-right: 15px;
-      }
-      
-      .author-info h4 {
-        margin: 0;
-        color: #333;
-        font-size: 1.1rem;
-      }
-      
-      .author-info p {
-        margin: 5px 0 0;
-        color: #666;
-        font-size: 0.9rem;
-      }
-    </style>
-
-    <div class="container">
-      <div class="section-title text-center" data-aos="fade-up">
-        <h3 style="color: #ff6600;">What Clients Say</h3>
-        <p class="text-muted">Feedback from satisfied clients</p>
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section alt" id="experience">
+      <div class="container narrow">
+        <header class="sec-head reveal"><span class="eyebrow">Experience</span><h2>My professional journey</h2></header>
+        <ol class="timeline">
+          <li class="reveal"><span class="when">2025 - Present</span><h3>Data Analysis</h3><b>CODTECH IT SOLUTIONS</b><p>Lead a team to get responsive insights.</p></li>
+          <li class="reveal" style="--d:100ms"><span class="when">2024 - Present</span><h3>Projects</h3><b>IT Training</b><p>Developed many projects on real-time data during training.</p></li>
+        </ol>
       </div>
-      
-      <div class="row" data-aos="fade-up">
-        <!-- Testimonial 1 -->
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-          <div class="testimonial-card">
-            <div class="testimonial-content">
-              "Onkar delivered exactly what we needed - a comprehensive sales dashboard that gave us insights we never had before. The project was completed on time and within budget."
-            </div>
-            <div class="testimonial-author">
-              <img src="assets/img/testimonials/testimonial-1.jpg" alt="NEELA">
-              <div class="author-info">
-                <h4>NEELA SANTOSH KUMAR</h4>
-                <p>Mentor, CODTECH</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Testimonial 2 -->
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-          <div class="testimonial-card">
-            <div class="testimonial-content">
-              "Professional, responsive, and skilled. Onkar transformed our messy Excel reports into a beautiful, automated Power BI solution."
-            </div>
-            <div class="testimonial-author">
-              <img src="assets/img/testimonials/testimonial-2.jpg" alt="Raj Patel">
-              <div class="author-info">
-                <h4>Raj Patel</h4>
-                <p>Operations Director, RetailPlus</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Testimonial 3 -->
-        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-          <div class="testimonial-card">
-            <div class="testimonial-content">
-              "Outstanding work quality and great communication throughout the project. Highly recommend for any BI or analytics needs."
-            </div>
-            <div class="testimonial-author">
-              <img src="assets/img/testimonials/testimonial-3.jpg" alt="NEELA">
-              <div class="author-info">
-                <h4>NEELA</h4>
-                <p>NEELA, CODTECH IT Solutions</p>
-              </div>
-            </div>
-          </div>
+    </section>
+
+    <!-- ============ BLOG / CERTIFICATES ============ -->
+    <section class="section" id="blogs">
+      <div class="container">
+        <header class="sec-head reveal"><span class="eyebrow">Recent posts</span><h2>Learning &amp; certifications</h2></header>
+        <div class="grid g3">
+          <article class="card post reveal">
+            <button class="thumb" data-img="assets/img/1-08c2fd9c-8abc-4be3-b032-2a55db6b1672_page-0001.jpg" aria-label="View certificate larger"><img loading="lazy" src="assets/img/1-08c2fd9c-8abc-4be3-b032-2a55db6b1672_page-0001.jpg" alt="Infosys Springboard course completion certificate"><span><i class="bi bi-arrows-fullscreen"></i></span></button>
+            <div class="body"><span class="pill">Infosys · Jun 8, 2025</span><h3>My experience with Business Development at Infosys Springboard</h3>
+              <p>Infosys Springboard is a free digital learning platform offering industry-aligned resources for students and professionals, bridging the gap between education and employability through courses in technology, business, and personal development.</p></div>
+          </article>
+          <article class="card post reveal" style="--d:80ms">
+            <button class="thumb" data-img="assets/img/WhatsApp%20Image%202025-06-24%20at%2010.50.10_fe313518.jpg" aria-label="View certificate larger"><img loading="lazy" src="assets/img/WhatsApp%20Image%202025-06-24%20at%2010.50.10_fe313518.jpg" alt="GCC-TBC typing certificate"><span><i class="bi bi-arrows-fullscreen"></i></span></button>
+            <div class="body"><span class="pill">Maharashtra Typing · Jul 2023</span><h3>Mastering typing for speed and accuracy: my GCC-TBC journey</h3>
+              <p>I completed the Government Certificate in Computer Typing Basic Course (GCC-TBC English 40 wpm) from the Maharashtra State Council of Examinations, earning an A Grade with a total score of 91.5/100.</p></div>
+          </article>
+          <article class="card post reveal" style="--d:160ms">
+            <button class="thumb" data-img="assets/img/WhatsApp%20Image%202025-06-24%20at%2010.50.11_61e4bb1c.jpg" aria-label="View certificate larger"><img loading="lazy" src="assets/img/WhatsApp%20Image%202025-06-24%20at%2010.50.11_61e4bb1c.jpg" alt="IIT Bombay Python certificate"><span><i class="bi bi-arrows-fullscreen"></i></span></button>
+            <div class="body"><span class="pill">IIT Bombay · Mar 22, 2025</span><h3>Building a strong Python foundation: certified by IIT Bombay</h3>
+              <p>I completed the Python 3.4.3 Training organized by the IT Education Centre, with course content from the Spoken Tutorial Project, IIT Bombay.</p></div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="projects">
-    <div class="container">
-      <div class="section-title">
-        <h3>My Projects</h3>
-        <p>Check out my recent work</p>
-      </div>
-      
-     
-      
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-img">
-            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Project">
-          </div>
-          <div class="project-content">
-            <span class="project-category">Analysis</span>
-            <h3>Retail Sales Data Analysis</h3>
-            <p>This project focuses on extracting insights from a retail sales database using SQL. I performed data cleaning, joined multiple tables, and wrote analytical queries to uncover trends like top-selling products, sales by region, and performance of sales representatives. Key concepts used include:Joins (INNER, LEFT, RIGHT) Aggregations and Grouping Subqueries and CTEs Window Functions Data Filtering and Sorting</p>
-            <a href="https://github.com/onkarmininath44/SQL-Portfolio-.git" class="btn btn-outline">View Details</a>
-          </div>
-        </div>
-        
-        <div class="project-card">
-          <div class="project-img">
-            <img src="https://drive.google.com/file/d/1CMz0I3PSq0gN5YA7ngSLdQpORCfkVFed/view?usp=drivesdk" alt="Project">
-          </div>
-          <div class="project-content">
-            <span class="project-category">UI/UX Design</span>
-            <h3>Finance Dashboard</h3>
-            <p>Modern dashboard for financial analytics with interactive charts</p>
-            <a href="https://github.com/onkarmininath44/DASHBOARD-DEVELOPMENT.git" class="btn btn-outline">View Details</a>
-          </div>
-        </div>
-        
-        <div class="project-card">
-          <div class="project-img">
-            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Project">
-          </div>
-          <div class="project-content">
-            <span class="project-category">Business Model Development for a Startup</span>
-            <h3>Business Tracker</h3>
-            <p>This project involved designing a complete business model framework for a startup idea using industry-standard strategies. I used tools like the Business Model Canvas and SWOT analysis to map out the company’s core structure and value delivery system.</p>
-            <a href="https://github.com/onkarmininath44/Business_Model" class="btn btn-outline">Download</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-img">
-            <img src="https://drive.google.com/uc?export=view&id=148LI6AzIOlkIaS_7c5tMRnGN-lYY58BR" alt="IPL Data Analysis">
-          </div>
-          <div class="project-content">
-            <span class="project-category">Data Analysis</span>
-            <h3>IPL Data Analysis</h3>
-            <p>Comprehensive analysis of IPL datasets with insights, trends, and visualizations for team and player performance.</p>
-            <a href="https://github.com/onkarmininath44/IPL-Data-Analysis-" class="btn btn-outline">View Details</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-img">
-            <img src="https://drive.google.com/file/d/1xbgmtuk88jU5oj6WgDEH-MTmjUGM2Y3V/view?usp=drivesdk" alt="Diwali Sales Analysis">
-          </div>
-          <div class="project-content">
-            <span class="project-category">Data Analysis</span>
-            <h3>Diwali Sales Analysis</h3>
-            <p>Comprehensive analysis of sales data during the Diwali festival with detailed visualizations and insights.</p>
-            <a href="https://github.com/onkarmininath44/Pythons-Libraries" class="btn btn-outline">View Details</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-img">
-            <img src="" alt="Vrinda-Sales-Analysis">
-          </div>
-          <div class="project-content">
-            <span class="project-category">Data Analysis</span>
-            <h3>Vrinda-Sales-Analysis</h3>
-            <p>This project analyzes the **Diwali Sales dataset (Vrinda Store)** to uncover customer insights and sales patterns.</p>
-            <a href="https://github.com/onkarmininath44/Vrinda-Sales-Analysis" class="btn btn-outline">View Details</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="services" class="services section bg-white text-dark py-5">
-  <style>
-    .section-title h3 {
-      position: relative;
-      display: inline-block;
-      padding-bottom: 5px;
-      margin-bottom: 20px;
-    }
-
-    .section-title h3::after {
-      content: "";
-      display: block;
-      width: 60px;
-      height: 3px;
-      background-color: #ff6600;
-      margin: 0 auto;
-      margin-top: 10px;
-    }
-
-    .service-item {
-      transition: all 0.4s ease;
-      background-color: #fff;
-      border: 1px solid #eee;
-      border-radius: 12px;
-      overflow: hidden;
-      text-align: left;
-      padding: 40px 25px;
-      height: 100%;
-    }
-
-    .service-item:hover {
-      border-color: #ff6600;
-      box-shadow: 0 10px 25px rgba(255, 102, 0, 0.15);
-      transform: translateY(-8px);
-    }
-
-    .service-item h4 {
-      font-weight: 600;
-      margin-bottom: 15px;
-      display: flex;
-      align-items: center;
-    }
-    
-    .service-item h4 i {
-      font-size: 1.5rem;
-      margin-right: 10px;
-      color: #ff6600;
-    }
-
-    .service-item p {
-      font-size: 15px;
-      color: #555;
-      margin-bottom: 15px;
-    }
-    
-    .service-item ul {
-      padding-left: 20px;
-      margin-bottom: 0;
-    }
-    
-    .service-item li {
-      margin-bottom: 8px;
-      color: #555;
-    }
-  </style>
-
-  <!-- Section Title -->
-  <div class="container section-title text-center" data-aos="fade-up">
-    <h3 class="">What I Can Do For Your Business</h3>
-    <p class="text-muted">Specialized services to transform your data into actionable insights</p>
-  </div><!-- End Section Title -->
-
-  <div class="container">
-    <div class="row gy-4">
-
-      <!-- Business Intelligence Dashboards -->
-      <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
-        <div class="service-item">
-          <h4><i class="bi bi-bar-chart-fill"></i> Business Intelligence Dashboards</h4>
-          <p>Create interactive, real-time dashboards that give you instant insights into your business performance</p>
-          <ul>
-            <li>Power BI & Tableau development</li>
-            <li>KPI tracking and monitoring</li>
-            <li>Executive reporting solutions</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Data Analysis & Reporting -->
-      <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
-        <div class="service-item">
-          <h4><i class="bi bi-graph-up-arrow"></i> Data Analysis & Reporting</h4>
-          <p>Transform raw data into actionable insights that drive business growth</p>
-          <ul>
-            <li>Sales performance analysis</li>
-            <li>Financial reporting automation</li>
-            <li>Market trend analysis</li>
-            <li>Customer behavior insights</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Process Optimization -->
-      <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
-        <div class="service-item">
-          <h4><i class="bi bi-arrow-repeat"></i> Process Optimization</h4>
-          <p>Streamline your reporting processes and eliminate manual work</p>
-          <ul>
-            <li>Automated report generation</li>
-            <li>Data pipeline setup</li>
-            <li>Excel to BI migration</li>
-            <li>Process documentation</li>
-          </ul>
-        </div>
-      </div>
-      
-      <!-- Custom Solutions -->
-      <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
-        <div class="service-item">
-          <h4><i class="bi bi-bullseye"></i> Custom Solutions</h4>
-          <p>Tailored analytics solutions designed for your specific business needs</p>
-          <ul>
-            <li>Industry-specific dashboards</li>
-            <li>Custom data visualizations</li>
-            <li>Integration with existing systems</li>
-            <li>Training and support</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-        <div class="service-item">
-          <h4> Data Collection & Cleaning</h4>
-          <p>Extract data from various sources (Excel, databases, APIs, web) Clean, preprocess, and structure your raw data for analysis Remove duplicates, handle missing values, and ensure data quality</p>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
-        <div class="service-item">
-          <h4>Performance Optimization</h4>
-          <p>Visual storytelling for faster decision-making</p>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
-        <div class="service-item">
-          <h4>Data Visualization & Reporting</h4>
-          <p>Build interactive dashboards using Power BI, or ExcelGenerate custom reports with charts, KPIs, and insights
-
-</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- Portfolio Section -->
-<section id="portfolio" class="portfolio section bg-light text-dark py-5">
-  <style>
-    .portfolio-item {
-      background-color: #fff;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
-      transition: all 0.4s ease;
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-    }
-    
-    .portfolio-item:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 10px 25px rgba(255, 102, 0, 0.15);
-    }
-    
-    .portfolio-content {
-      padding: 25px;
-      flex-grow: 1;
-      display: flex;
-      flex-direction: column;
-    }
-    
-    .portfolio-item h3 {
-      font-size: 1.5rem;
-      margin-bottom: 10px;
-      color: #333;
-    }
-    
-    .portfolio-meta {
-      display: flex;
-      justify-content: space-between;
-      margin-bottom: 15px;
-      font-size: 0.9rem;
-      color: #666;
-    }
-    
-    .portfolio-challenge,
-    .portfolio-solution,
-    .portfolio-features,
-    .portfolio-results {
-      margin-bottom: 20px;
-    }
-    
-    .portfolio-challenge h4,
-    .portfolio-solution h4,
-    .portfolio-features h4,
-    .portfolio-results h4 {
-      font-size: 1.1rem;
-      margin-bottom: 10px;
-      color: #ff6600;
-    }
-    
-    .portfolio-features ul,
-    .portfolio-results ul {
-      padding-left: 20px;
-      margin-bottom: 0;
-    }
-    
-    .portfolio-features li,
-    .portfolio-results li {
-      margin-bottom: 5px;
-    }
-    
-    .portfolio-image {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-    }
-    
-    .portfolio-feedback {
-      background-color: #f9f9f9;
-      padding: 15px;
-      border-radius: 8px;
-      font-style: italic;
-      margin-top: auto;
-    }
-    
-    .portfolio-feedback strong {
-      display: block;
-      text-align: right;
-      margin-top: 10px;
-    }
-  </style>
-
-  <!-- Section Title -->
-  <div class="container section-title text-center" data-aos="fade-up">
-    <h3 style="color: #ff6600;">Featured Projects</h3>
-    <p class="text-muted">Real-world business intelligence solutions that deliver results</p>
-  </div>
-
-  <div class="container">
-    <div class="row gy-4">
-
-      <!-- Portfolio Item 1 -->
-      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-        <div class="portfolio-item">
-          <img src="assets/img/portfolio/retail-dashboard.jpg" class="portfolio-image" alt="Retail Sales Dashboard">
-          <div class="portfolio-content">
-            <h3>Retail Sales Performance Dashboard</h3>
-            <div class="portfolio-meta">
-              <span><strong>Industry:</strong> Retail</span>
-              <span><strong>Duration:</strong> 3 weeks</span>
-              <span><strong>Tools:</strong> Power BI, SQL, Excel</span>
-            </div>
-            
-            <div class="portfolio-challenge">
-              <h4>The Challenge</h4>
-              <p>Client was spending 20+ hours weekly creating manual reports and struggled to identify sales trends quickly across multiple store locations and product categories.</p>
-            </div>
-            
-            <div class="portfolio-solution">
-              <h4>My Solution</h4>
-              <p>Developed an automated Power BI dashboard that consolidates data from 5 different sources and provides real-time sales insights with drill-down capabilities by region, product, and time period.</p>
-            </div>
-            
-            <div class="portfolio-features">
-              <h4>Key Features</h4>
-              <ul>
-                <li>Real-time data refresh every 15 minutes</li>
-                <li>Interactive filters for region, product, and time period</li>
-                <li>Automated alert system for performance thresholds</li>
-                <li>Mobile-responsive design for on-the-go access</li>
-              </ul>
-            </div>
-            
-            <div class="portfolio-results">
-              <h4>Results Delivered</h4>
-              <ul>
-                <li>Reduced reporting time from 20 hours to 2 hours per week (90% time savings)</li>
-                <li>Improved decision-making speed by 60%</li>
-                <li>Identified $50K in potential cost savings through trend analysis</li>
-                <li>Increased team productivity by eliminating manual data entry</li>
-              </ul>
-            </div>
-            
-            <div class="portfolio-feedback">
-              "Onkar's dashboard transformed how we understand our business. We can now make data-driven decisions in minutes, not days."
-              <strong>- NEELA</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Portfolio Item 2 -->
-      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-        <div class="portfolio-item">
-          <img src="assets/img/portfolio/finance-dashboard.jpg" class="portfolio-image" alt="Financial Analytics Dashboard">
-          <div class="portfolio-content">
-            <h3>Financial Analytics Dashboard</h3>
-            <div class="portfolio-meta">
-              <span><strong>Industry:</strong> Finance</span>
-              <span><strong>Duration:</strong> 4 weeks</span>
-              <span><strong>Tools:</strong> Tableau, Python, SQL</span>
-            </div>
-            
-            <div class="portfolio-challenge">
-              <h4>The Challenge</h4>
-              <p>Financial institution needed to consolidate data from multiple systems to track performance metrics and identify growth opportunities while ensuring regulatory compliance.</p>
-            </div>
-            
-            <div class="portfolio-solution">
-              <h4>My Solution</h4>
-              <p>Created a comprehensive Tableau dashboard suite that integrated data from 7 sources, providing a unified view of financial performance with automated compliance reporting.</p>
-            </div>
-            
-            <div class="portfolio-features">
-              <h4>Key Features</h4>
-              <ul>
-                <li>Daily data integration from multiple systems</li>
-                <li>Trend analysis with predictive forecasting</li>
-                <li>Compliance monitoring with automated alerts</li>
-                <li>Secure, role-based access controls</li>
-              </ul>
-            </div>
-            
-            <div class="portfolio-results">
-              <h4>Results Delivered</h4>
-              <ul>
-                <li>Reduced monthly closing process by 3 days</li>
-                <li>Improved forecast accuracy by 35%</li>
-                <li>Eliminated 15 hours of manual compliance reporting weekly</li>
-                <li>Identified $120K in cost-saving opportunities</li>
-              </ul>
-            </div>
-            
-            <div class="portfolio-feedback">
-              "The financial dashboard Onkar created has become an essential tool for our executive team. The insights we've gained have directly contributed to our growth strategy."
-              <strong>- NEELA, CODTECH</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- Experience Section -->
-  <section id="experience" class="experience">
-    <div class="container">
-      <div class="section-title">
-        <h3>Work Experience</h3>
-        <p>My professional journey</p>
-      </div>
-      
-     <div class="timeline-item left">
-          <div class="timeline-content">
-            <span class="timeline-period">2024 - Present</span>
-            <h3>Projects</h3>
-            <h4>It Traning <Center></Center></h4>
-            <p>Developed Many Projects on Real-Time Data During Traning.</p>
-          </div>
-        </div>
-
-      <div class="timeline">
-        <div class="timeline-item left">
-          <div class="timeline-content">
-            <span class="timeline-period">2025 - Present</span>
-            <h3>Data Analysis</h3>
-            <h4>CODTECH IT SOLUTIONS</h4>
-            <p>Lead a team to get responsive insights.</p>
-          </div>
-        </div>
-
-        
-       <!-- <div class="timeline-item left">
-          <div class="timeline-content">
-            <span class="timeline-period">2017 - 2019</span>
-            <h3>Web Designer</h3>
-            <h4>Creative Studio</h4>
-            <p>Created website designs and prototypes using modern design tools.</p>
-          </div>
-        </div> -->
-      </div>
-    </div>
-  </section>
-  <style>
-    .experience {
-      background-color: var(--light);
-    }
-    
-    .timeline {
-      position: relative;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    
-    .timeline::after {
-      content: '';
-      position: absolute;
-      width: 4px;
-      background-color: var(--light-gray);
-      top: 0;
-      bottom: 0;
-      left: 50%;
-      margin-left: -2px;
-      border-radius: 2px;
-    }
-    
-    .timeline-item {
-      padding: 20px 40px;
-      position: relative;
-      width: 50%;
-      box-sizing: border-box;
-      margin-bottom: 30px;
-    }
-    
-    .timeline-item::after {
-      content: '';
-      position: absolute;
-      width: 18px;
-      height: 18px;
-      background-color: white;
-      border: 3px solid var(--primary);
-      top: 22px;
-      border-radius: 50%;
-      z-index: 1;
-    }
-    
-    .timeline-item.left {
-      left: 0;
-    }
-    
-    .timeline-item.right {
-      left: 50%;
-    }
-    
-    .timeline-item.left::after {
-      right: -9px;
-    }
-    
-    .timeline-item.right::after {
-      left: -9px;
-    }
-    
-    .timeline-content {
-      padding: 25px;
-      background-color: white;
-      position: relative;
-      border-radius: 12px;
-      box-shadow: var(--card-shadow);
-      transition: var(--transition);
-    }
-    
-    .timeline-content:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-    }
-    
-    .timeline-period {
-      display: inline-block;
-      background: var(--primary);
-      color: white;
-      padding: 5px 15px;
-      border-radius: 30px;
-      font-size: 0.9rem;
-      margin-bottom: 15px;
-    }
-    
-    .timeline-content h3 {
-      font-size: 1.25rem;
-      margin-bottom: 10px;
-    }
-    
-    .timeline-content h4 {
-      font-size: 1.05rem;
-      margin-bottom: 15px;
-      color: var(--gray);
-      font-weight: 500;
-    }
-
-    @media (max-width: 991px) {
-      .timeline::after {
-        left: 31px;
-      }
-      
-      .timeline-item {
-        width: 100%;
-        padding-left: 70px;
-        padding-right: 25px;
-      }
-      
-      .timeline-item.right {
-        left: 0;
-      }
-      
-      .timeline-item.left::after, 
-      .timeline-item.right::after {
-        left: 21px;
-      }
-    }
-  </style>
-
-
-
-<section id="blogs" class="recent-posts section py-5 bg-light">
-
-  <!-- Section Title -->
-  <div class="container section-title text-center mb-5" data-aos="fade-up">
-    <h3>Recent Posts</h3>
-    <p class="text-muted">Recent Blog Posts</p>
-  </div><!-- End Section Title -->
-
-  <div class="container">
-    <div class="row gy-4">
-
-      <!-- Post 1 -->
-      <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-        <article class="post-card shadow-sm rounded bg-white p-3 h-100 d-flex flex-column">
-          <div class="post-img rounded overflow-hidden mb-3">
-            <img src="assets\img\1-08c2fd9c-8abc-4be3-b032-2a55db6b1672_page-0001.jpg" alt="BI" class="img-fluid w-100">
-          </div>
-
-          <p class="post-category text-orange fw-semibold mb-2"> My Experience with Business Development at Infosys Springboard</p>
-
-          <h3 class="title mb-3">
-            <a href="blog-details.html" class="text-dark text-decoration-none">Infosys Springboard is a free digital learning platform by Infosys, offering industry-aligned learning resources for students and professionals. It’s designed to bridge the gap between education and employability through courses in technology, business, and personal development.
-
-</a>
-          </h3>
-
-          <div class="d-flex align-items-center mt-auto">
-            <img src="https://www.infosys.com/content/dam/infosys-web/en/global-resource/18/springboard-logo.png" alt="Infosys" class="img-fluid post-author-img flex-shrink-0 rounded-circle" style="width:40px; height:40px;">
-            <div class="post-meta ms-3">
-              <p class="post-author mb-0 fw-semibold">Infosys</p>
-              <p class="post-date mb-0 text-muted" style="font-size:0.9rem;">
-                <time datetime="2022-01-01">Jun 8, 2025</time>
-              </p>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Post 2 -->
-      <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-        <article class="post-card shadow-sm rounded bg-white p-3 h-100 d-flex flex-column">
-          <div class="post-img rounded overflow-hidden mb-3">
-            <img src="assets\img\WhatsApp Image 2025-06-24 at 10.50.10_fe313518.jpg" alt="Typing" class="img-fluid w-100">
-          </div>
-
-          <p class="post-category text-orange fw-semibold mb-2"> Mastering Typing for Speed and Accuracy — My GCC-TBC Certification Journey</p>
-
-          <h3 class="title mb-3">
-            <a href="blog-details.html" class="text-dark text-decoration-none">Typing is often underestimated in the digital world, but its impact on productivity and accuracy is immense. I recently completed the Government Certificate in Computer Typing Basic Course (GCC-TBC English 40 wpm) from the Maharashtra State Council of Examinations, and I’m proud to share that I earned an A Grade with a total score of 91.5/100.</a>
-          </h3>
-
-          <div class="d-flex align-items-center mt-auto">
-            <img src="https://mahabharti.in/wp-content/uploads/2022/12/MSCE-Pune-Maharashtra-Typing-Exam-2023.jpg" alt="Maharashtra-Typing" class="img-fluid post-author-img flex-shrink-0 rounded-circle" style="width:40px; height:40px;">
-            <div class="post-meta ms-3">
-              <p class="post-author mb-0 fw-semibold">Maharashtra-Typing</p>
-              <p class="post-date mb-0 text-muted" style="font-size:0.9rem;">
-                <time datetime="2022-06-05">Jul 2023</time>
-              </p>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Post 3 -->
-      <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-        <article class="post-card shadow-sm rounded bg-white p-3 h-100 d-flex flex-column">
-          <div class="post-img rounded overflow-hidden mb-3">
-            <img src="assets\img\WhatsApp Image 2025-06-24 at 10.50.11_61e4bb1c.jpg" alt="Entertainment" class="img-fluid w-100">
-          </div>
-
-          <p class="post-category text-orange fw-semibold mb-2">Building a Strong Python Foundation — Certified by IIT Bombay</p>
-
-          <h3 class="title mb-3">
-            <a href="blog-details.html" class="text-dark text-decoration-none">I’m excited to share that I successfully completed the Python 3.4.3 Training organized by the IT Education Centre with course content from the Spoken Tutorial Project, IIT Bombay.</a>
-          </h3>
-
-          <div class="d-flex align-items-center mt-auto">
-            <img src="https://bpmskaramoodu.com/wp-content/uploads/2024/09/iit-bombay-spoken-tutorial-2.png" alt="IIT-Bombay" class="img-fluid post-author-img flex-shrink-0 rounded-circle" style="width:40px; height:40px;">
-            <div class="post-meta ms-3">
-              <p class="post-author mb-0 fw-semibold">IIT-Bombay</p>
-              <p class="post-date mb-0 text-muted" style="font-size:0.9rem;">
-                <time datetime="2022-06-22">Mar 22, 2025</time>
-              </p>
-            </div>
-          </div>
-        </article>
-      </div>
-
-    </div><!-- End recent posts list -->
-  </div>
-</section>
-
-<style>
-  .text-orange {
-    color: #ff6600;
-  }
-
-  .post-card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    cursor: pointer;
-  }
-  .post-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 15px 40px rgba(255, 102, 0, 0.15);
-  }
-
-  .post-category {
-    font-size: 0.9rem;
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
-  }
-
-  .post-author-img {
-    object-fit: cover;
-  }
-
-  .post-meta p {
-    margin: 0;
-  }
-</style>
-
-<!-- Contact Section -->
-<section id="contact" class="contact section">
-
-  <!-- Section Title -->
-  <div class="container section-title" data-aos="fade-up">
-    <h3>Contact</h3>
-    <p>Contact Us</p>
-  </div><!-- End Section Title -->
-
-  <div class="container" data-aos="fade" data-aos-delay="100">
-
-    <div class="row gy-4">
-
-      <div class="col-lg-4">
-        <!-- Address -->
-        <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-          <i class="bi bi-geo-alt flex-shrink-0"></i>
+    <!-- ============ CTA ============ -->
+    <section class="section cta-sec" id="cta">
+      <div class="container">
+        <div class="cta reveal">
           <div>
-            <h3>Address</h3>
-            <p>
-              <a href="https://www.google.com/maps/search/?api=1&query=Shirapur+Dhanora,+Ashti,+Beed,+Maharashtra+414202" 
-                 target="_blank" style="text-decoration: none; color: inherit;">
-                At Post Shirapur Dhanora, Tal. Ashti, Dist. Beed, Maharashtra - 414202
-              </a>
-            </p>
+            <h2>Ready to unlock your data's potential?</h2>
+            <p>Let's discuss how I can help transform your business with powerful data insights.</p>
+            <ol class="steps">
+              <li><b>Free consultation</b> 30-minute discussion about your needs</li>
+              <li><b>Custom proposal</b> Tailored solution with timeline and pricing</li>
+              <li><b>Project delivery</b> High-quality results with ongoing support</li>
+            </ol>
           </div>
-        </div><!-- End Info Item -->
-
-        <!-- Phone -->
-        <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-          <i class="bi bi-telephone flex-shrink-0"></i>
-          <div>
-            <h3>Call Us</h3>
-            <p>
-              <a href="tel:+919834718207" style="text-decoration: none; color: inherit;">
-                +91-9834718207
-              </a>
-            </p>
+          <div class="cta-side">
+            <a href="#contact" class="btn btn-light magnetic">Get Started <i class="bi bi-arrow-right"></i></a>
+            <a href="mailto:onkardevkar4@gmail.com"><i class="bi bi-envelope"></i> onkardevkar4@gmail.com</a>
           </div>
-        </div><!-- End Info Item -->
-
-        <!-- Email -->
-        <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-          <i class="bi bi-envelope flex-shrink-0"></i>
-          <div>
-            <h3>Email Us</h3>
-            <p>
-              <a href="mailto:onkardevkar4@gmail.com" style="text-decoration: none; color: inherit;">
-                onkardevkar4@gmail.com
-              </a>
-            </p>
-          </div>
-        </div><!-- End Info Item -->
+        </div>
       </div>
+    </section>
 
-      <!-- Contact Form -->
-      <div class="col-lg-8">
-        <form action="https://formspree.io/f/mwpnnjnk" method="POST" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-          <div class="row gy-4">
-
-            <div class="col-md-6">
-              <input type="text" name="name" class="form-control" placeholder="Your Name" required>
-            </div>
-
-            <div class="col-md-6 ">
-              <input type="email" class="form-control" name="email" placeholder="Your Email" required>
-            </div>
-
-            <div class="col-md-12">
-              <input type="text" class="form-control" name="subject" placeholder="Subject" required>
-            </div>
-
-            <div class="col-md-12">
-              <textarea class="form-control" name="message" rows="6" placeholder="Message" required></textarea>
-            </div>
-
-            <div class="col-md-12 text-center">
-              <div class="loading">Loading</div>
-              <div class="error-message"></div>
-              <div class="sent-message">Your message has been sent. Thank you!</div>
-
-              <button type="submit">Send Message</button>
-            </div>
-
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="sec-head reveal"><span class="eyebrow">Contact</span><h2>Let's build something great</h2></header>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a class="card info reveal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shirapur+Dhanora,+Ashti,+Beed,+Maharashtra+414202"><i class="bi bi-geo-alt"></i><div><b>Address</b><span>At Post Shirapur Dhanora, Tal. Ashti, Dist. Beed, Maharashtra - 414202</span></div></a>
+            <a class="card info reveal" style="--d:80ms" href="tel:+919834718207"><i class="bi bi-telephone"></i><div><b>Call</b><span>+91-9834718207</span></div></a>
+            <a class="card info reveal" style="--d:160ms" href="mailto:onkardevkar4@gmail.com"><i class="bi bi-envelope"></i><div><b>Email</b><span>onkardevkar4@gmail.com</span></div></a>
           </div>
-        </form>
-      </div><!-- End Contact Form -->
-
-    </div>
-  </div>
-</section><!-- /Contact Section -->
-
-
-<!-- Formspree Redirect Script -->
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const form = document.querySelector(".php-email-form");
-
-  form.addEventListener("submit", async function (e) {
-    e.preventDefault();
-
-    const formData = new FormData(form);
-    const action = form.getAttribute("action");
-
-    const response = await fetch(action, {
-      method: "POST",
-      body: formData,
-      headers: { 'Accept': 'application/json' }
-    });
-
-    if (response.ok) {
-      // Show success message
-      document.querySelector(".sent-message").style.display = "block";
-      document.querySelector(".error-message").style.display = "none";
-      
-      // Redirect after 2 seconds
-      setTimeout(() => {
-        window.location.href = "https://onkarmininath44.github.io/MY_PORTFOLIO-/#contact";
-      }, 2000);
-      
-      form.reset();
-    } else {
-      document.querySelector(".error-message").style.display = "block";
-    }
-  });
-});
-</script>
-
-
-
-
+          <form class="card form reveal" id="contactForm" action="https://formspree.io/f/mwpnnjnk" method="POST" novalidate>
+            <div class="row">
+              <label class="field"><input type="text" name="name" placeholder=" " required><span>Your name</span></label>
+              <label class="field"><input type="email" name="email" placeholder=" " required><span>Your email</span></label>
+            </div>
+            <label class="field"><input type="text" name="subject" placeholder=" " required><span>Subject</span></label>
+            <label class="field"><textarea name="message" rows="5" placeholder=" " required></textarea><span>Message</span></label>
+            <button type="submit" class="btn btn-primary">Send message <i class="bi bi-send"></i></button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
- <footer id="footer" class="footer dark-background py-5 text-white">
-  <div class="container">
-
-    <div class="row gy-4">
-
-      <!-- About & Social -->
-      <div class="col-lg-4 col-md-6">
-        <h3 class="sitename mb-3">Onkar Devkar</h3>
-        <p>Et aut eum quis fuga eos sunt ipsa nihil. Labore corporis magni eligendi fuga maxime saepe commodi placeat.</p>
-        <div class="social-links d-flex gap-3 mt-3">
-          <a href="#" class="text-white fs-4"><i class="bi bi-twitter"></i></a>
-          <a href="https://www.facebook.com/profile.php?id=100064905189285" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
-          <a href="https://www.instagram.com/onkar_devkar8207/" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
-          <a href="#" class="text-white fs-4"><i class="bi bi-skype"></i></a>
-          <a href="https://www.linkedin.com/in/onkar-devkar-318a54348/" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container foot-grid">
+      <div>
+        <a href="#top" class="brand"><span class="brand-mark">O</span><span class="brand-name">Onkar Devkar</span></a>
+        <p>Business Intelligence Analyst turning raw data into clear dashboards and decisions with Power BI, Tableau, Excel and SQL.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/onkar-devkar-318a54348/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/onkarmininath44" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.instagram.com/onkar_devkar8207/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=100064905189285" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="mailto:onkardevkar4@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
         </div>
       </div>
-
-      <!-- Quick Links -->
-      <div class="col-lg-2 col-md-6">
-        <h5 class="mb-3">Quick Links</h5>
-        <ul class="list-unstyled">
-          <li><a href="#hero" class="text-white text-decoration-none">Home</a></li>
-          <li><a href="#about" class="text-white text-decoration-none">About</a></li>
-          <li><a href="#services" class="text-white text-decoration-none">Services</a></li>
-          <li><a href="#portfolio" class="text-white text-decoration-none">Portfolio</a></li>
-          <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-<div class="col-lg-3 col-md-6">
-  <h5 class="mb-3">Contact Info</h5>
-  <p><i class="bi bi-geo-alt-fill me-2"></i>At Post Shirapur Dhanora, Tal. Ashti, Dist. Beed, Maharashtra - 414202</p>
-  <p>
-    <i class="bi bi-envelope-fill me-2"></i>
-    <a href="mailto:onkardevkar4@gmail.com">onkardevkar4@gmail.com</a>
-  </p>
-  <p>
-    <i class="bi bi-telephone-fill me-2"></i>
-    <a href="tel:+919834718207">+91-9834718207</a>
-  </p>
-</div>
-
-
-      <!-- Newsletter Signup -->
-      <div class="col-lg-3 col-md-6">
-        <h5 class="mb-3">Newsletter</h5>
-        <p>Subscribe to our newsletter for latest updates.</p>
-        <form action="#" method="post" class="d-flex flex-column gap-2">
-          <input type="email" name="email" placeholder="Your email" class="form-control" required>
-          <button type="submit" class="btn btn-white text-white">Subscribe</button>
-        </form>
-      </div>
-
+      <div><h4>Quick links</h4><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>At Post Shirapur Dhanora, Tal. Ashti, Dist. Beed, Maharashtra - 414202</li><li><a href="mailto:onkardevkar4@gmail.com">onkardevkar4@gmail.com</a></li><li><a href="tel:+919834718207">+91-9834718207</a></li></ul></div>
     </div>
+    <div class="container foot-bottom"><span>&copy; 2025 <b>Onkar Devkar</b>. All rights reserved.</span><span>Designed by <a href="https://www.linkedin.com/in/akshay-sase-87911034b/" target="_blank" rel="noopener">Akshay Sase</a></span></div>
+  </footer>
 
-    <hr class="mt-5 border-warning">
+  <button class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
 
-    <div class="text-center small pt-3">
-      <span>&copy; 2025 <strong class="sitename">Selecao</strong>. All Rights Reserved.</span>
-      <br>
-      <span>Designed by <a href="https://www.linkedin.com/in/akshay-sase-87911034b/" class="text-decoration-none" style="color:orangered;">Akshay Sase</a>
+  <div class="lightbox" id="lightbox" hidden><button class="icon-btn close" aria-label="Close"><i class="bi bi-x-lg"></i></button><img alt=""></div>
 
-  </div>
-</footer>
-
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-  <!-- Bootstrap Icons -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
-
-<!-- AOS Animation -->
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-  AOS.init();
-</script>
-
-
+  <script src="assets/js/site.js"></script>
 </body>
-
 </html>
